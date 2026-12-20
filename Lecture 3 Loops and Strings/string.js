@@ -1,0 +1,1 @@
+// String --> String is a sequence of characters used to represent text
